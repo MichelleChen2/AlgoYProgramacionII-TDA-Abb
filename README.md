@@ -127,7 +127,7 @@ izquierdo del nodo anterior es el nodo a quitar, entonces, su izquierda sería e
 de cuál no es NULL) del nodo a quitar. Libero el nodo a quitar cuando termino de re apuntar los nodos con `free`. 
 
 <div align="center">
-<img width="100%" src="img/quitarUnHijos.jpg">
+<img width="100%" src="img/quitarUnHijo.jpg">
 </div>
 
 Por último, resto uno al tamaño del árbol y devuelvo el elemento del nodo a quitar. 

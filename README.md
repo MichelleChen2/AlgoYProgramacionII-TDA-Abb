@@ -120,6 +120,10 @@ de cuál no es NULL) del nodo a quitar. Libero el nodo a quitar cuando termino d
 
 Por último, resto uno al tamaño del árbol y devuelvo el elemento del nodo a quitar. 
 
+<div align="center">
+<img width="100%" src="img/quitar.jpg">
+</div>
+
 ### void abb_destruir(abb_t *arbol) y void abb_destruir_todo(abb_t *arbol, void (*destructor)(void *))
 
 Destruyo el árbol de manera recursiva recorriendo el árbol en **postorden**. Agregué una función para la destrucción 

@@ -385,6 +385,3 @@ La operación **recorrer** tiene complejidad **O(N)** por tener que recorrer tod
  El árbol binario de búsqueda es un árbol binario implementada tal que el criterio de búsqueda coincide con la de la búsqueda 
  binaria. 
 
-<div align="center">
-<img width="100%" src="img/DiagramaInsertar.jpg">
-</div>

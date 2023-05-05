@@ -2,7 +2,6 @@
 #include "abb_estructura_privada.h"
 #include <stddef.h>
 #include <stdlib.h>
-#include <stdio.h>  // Eliminar
  
 typedef struct vector {
         void **vector; 
@@ -17,14 +16,12 @@ abb_t *abb_crear(abb_comparador comparador)
         if (comparador == NULL)
                 return NULL; 
 
-        abb_t *abb = malloc(1 * sizeof(abb_t));
+        abb_t *abb = calloc(1, sizeof(abb_t));
 
         if (abb == NULL)
                 return NULL;
         
         abb->comparador = comparador;
-        abb->nodo_raiz = NULL; 
-        abb->tamanio = 0; 
         return abb;
 }
 

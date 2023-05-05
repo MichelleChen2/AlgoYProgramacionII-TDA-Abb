@@ -1,22 +1,23 @@
 # TDA ABB
 
-## Repositorio de (Nombre Apellido) - (Padrón) - (Mail)
+## Repositorio de Michelle Chen - 105506 - mchen@fi.uba.ar
 
 - Para compilar:
 
 ```bash
-línea de compilación
+gcc src/*.c pruebas_alumno.c -std=c99 -Wall -Wconversion -Wtype-limits -pedantic -Werror -02 -g -o pruebas_alumno
 ```
 
 - Para ejecutar:
 
 ```bash
-línea de ejecución
+./pruebas_chanutron
+./pruebas_alumno
 ```
 
 - Para ejecutar con valgrind:
 ```bash
-línea con valgrind
+valgrind --leak-check=full --track-origins=yes --show-reachable=yes --error-exitcode=2 --show-leak-kinds=all --trace-children=yes ./p
 ```
 ---
 ##  Funcionamiento
@@ -179,6 +180,10 @@ y de esta **raíz** puede tener conectada 0 o muchos **sub-árboles** no vacíos
 El/los inmediato/s nodo/s sucesor/es conectado a un nodo es/son llamado/s **nodo hijo**. Y el inmediato predecesor conectado a un nodo es el **nodo padre**.  Un árbol general o **árbol n-arios** puede haber hasta n nodo hijo para cada nodo padre. Un 
 **nodo hoja** es un nodo sin hijos, es decir, sin ningún nodo sucesor. 
 
+<div align="center">
+<img width="100%" src="img/arbolesGenerales.jpg">
+</div>
+
 Las operaciones básicas de un árbol n-arios:
 
     **crear**
@@ -237,6 +242,10 @@ de los elementos del árbol.
 Los **árboles binarios** son los árboles que pueden tener como **máximo 0 a 2 sub-árboles** por nodo, es decir, 
 cada nodo del árbol puede tener un hijo izquierdo y un hijo derecho. Los árboles binarios están íntimamente con
 las operaciones de búsqueda con el objetivo de aproximarse a la búsqueda binaria. 
+
+<div align="center">
+<img width="100%" src="img/arbolesBinarios.jpg">
+</div>
 
 Las operaciones básicas de un árbol binario: 
 
@@ -298,6 +307,10 @@ que satisfaga las siguientes condiciones:
 - La clave en el **nodo derecho** del hijo (si existe) es **mayor** que la clave en el nodo padre. 
 - Los sub-árboles derecho e izquierdo son también árboles binarios de búsqueda. 
 
+<div align="center">
+<img width="100%" src="img/arbolesBinariosBusqueda.jpg">
+</div>
+
 Las operaciones básicas de un ABB son: 
 
     **crear**
@@ -336,5 +349,18 @@ La operación **recorrer** tiene complejidad **O(N)** por tener que recorrer tod
 
  ## por qué es importante la distinción de cada uno de estos diferentes tipos de árboles. ##
 
- Es importante la distinción de cada uno de los diferentes tipos de árboles porque cada tipo de árbol tiene 
- sus propias características y propiedades específicas que los hacen adecuados para diferentes tareas y usos. 
+ El árbol en general es un tipo de dato abstructo (TDA) que mejora la complejidad algorítmica de una lista enlazada para
+ una gran cantidad de datos, que en caso promedio, sería O(LOG N). Dentro del tipo de dato árbol existen diferentes variantes 
+ implementadas con diferentes propiedades y características que se adecuan a diferentes usos. 
+
+ Uno de ellos es el árbol binario en que cada nodo, en vez de poder tener enlazados n otros nodos, solamente puede tener entre 0
+ y 2 nodos. Como para cada nodo tengo una máxima de 2 nodos, cuando realizo alguna operación necesito alguna forma de saber hacia
+ qué lado seguir, por el sub-árbol izquierdo o derecho. Sin esa operación de búsqueda, el árbol binario en sí solo carece de mucha
+ utilidad. 
+
+ El árbol binario de búsqueda es un árbol binario implementada tal que el criterio de búsqueda coincide con la de la búsqueda 
+ binaria. 
+
+<div align="center">
+<img width="100%" src="img/DiagramaInsertar.jpg">
+</div>

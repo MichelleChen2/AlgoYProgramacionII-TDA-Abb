@@ -155,8 +155,16 @@ la función sumo uno a la cantidad de invocaciones.
 En vez de pasar el puntero a invocaciones, paso la dirección del puntero a invocaciones, con puntero doble logro modificar
 la variable `invocaciones_funcion` en `abb_con_cada_elemento`. 
 
+<div align="center">
+<img width="100%" src="img/preorden.jpg">
+</div>
+
 - `bool abb_recorrido_inorden(nodo_abb_t *nodo_padre, bool (*funcion) (void *, void *), void *aux, size_t *invocaciones)`:
 Evalúo si el `nodo_padre` es NULL, si lo es he terminado de recorrer y devuelvo true. Después para el recorrido inorden, primero debería visitar el subárbol izquierdo, después el padre y por último el derecho. La funciónde `abb_recorrido_inorden` es parecida a la del `abb_recorrido_preorden`, pero en vez de visitar el nodo antes visitar el sub-árbol izquierdo, visito el nodo despues de visitar el sub_árbol izquierdo. 
+
+<div align="center">
+<img width="100%" src="img/inorden.jpg">
+</div>
 
 - `bool abb_recorrido_postorden(nodo_abb_t *nodo_padre, bool (*funcion) (void *, void *), void *aux, size_t *invocaciones)`:
 Recorro primero los nodos del sub-árbol izquierdo, después los del sub_árbol derecho y por último el nodo actual. Si en cualquiera
@@ -164,6 +172,10 @@ de los dos recorridos el resultado de la función es false entonces devuelvo `fa
 `false`. Necesito evauluar dos veces el resultado de la función una para el recorrido izquierdo y otra para el derecho. 
 
 Costó para el recorrido postorden ver en qué momentos debería evaluar si el resultado de la función es `false`. 
+
+<div align="center">
+<img width="100%" src="img/postorden.jpg">
+</div>
 
 ### size_t abb_recorrer(abb_t *arbol, abb_recorrido recorrido, void **array, size_t tamanio_array)
 

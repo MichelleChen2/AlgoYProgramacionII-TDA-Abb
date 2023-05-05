@@ -101,6 +101,10 @@ libero el nodo a quitar. Si el nodo anterior al nodo a quitar es NULL significa 
 árbol, como la función `free` devuelve la memoria, pero no hace nada con el contenido dentro de la memoria, apunto el
 `nodo_raiz`a NULL. 
 
+<div align="center">
+<img width="100%" src="img/quitarHoja.jpg">
+</div>
+
 - Si ninguno de los dos sub-árboles son vacíos entonces estoy en el caso de **nodo con dos hojas**. Uso la función creada
 `nodo_abb_t *buscar_predecesor_inorden(nodo_abb_t *nodo_a_quitar_izquierda)` para buscar el predecesor inorden. 
 Actualizo el elemento del nodo a quitar con el elemento del predecesor inorden encontrado. 
@@ -111,6 +115,10 @@ busco el **nodo anterior del predecesor inorden** con la función `nodo_abb_t *a
 tiene el nodo izquierdo del predecesor al nodo derecho del nodo anterior al predecesor. Por último, libero el nodo
 predecesor con `free`.
 
+<div align="center">
+<img width="100%" src="img/quitarDosHijos.jpg">
+</div>
+
 - El último caso sería cuando el nodo a quitar tiene solamente **nodo izquierdo o nodo derecho**. Para ese caso, si el 
 **nodo anterior al nodo a quitar** es NULL significa que el nodo a quitar es el `nodo_raiz` por lo que re apunto el 
 `nodo_raiz` al nodo izquierdo o derecho distinto de NULL. Si el nodo derecho del nodo anterior es el nodo a quitar, 
@@ -118,11 +126,11 @@ su derecha, entonces, sería el nodo izquierdo o derecho (dependiendo de cuál n
 izquierdo del nodo anterior es el nodo a quitar, entonces, su izquierda sería el nodo izquierdo o derecho (dependiendo 
 de cuál no es NULL) del nodo a quitar. Libero el nodo a quitar cuando termino de re apuntar los nodos con `free`. 
 
-Por último, resto uno al tamaño del árbol y devuelvo el elemento del nodo a quitar. 
-
 <div align="center">
-<img width="100%" src="img/quitar.jpg">
+<img width="100%" src="img/quitarUnHijos.jpg">
 </div>
+
+Por último, resto uno al tamaño del árbol y devuelvo el elemento del nodo a quitar. 
 
 ### void abb_destruir(abb_t *arbol) y void abb_destruir_todo(abb_t *arbol, void (*destructor)(void *))
 

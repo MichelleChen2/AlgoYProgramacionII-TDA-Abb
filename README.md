@@ -1,6 +1,6 @@
-# TDA ABB
+## Algoritmos y Progamación II - 1C2023
 
-## Repositorio de Michelle Chen - 105506 - mchen@fi.uba.ar
+### TDA Abb: de Michelle Chen - 105506 - mchen@fi.uba.ar
 
 - Para compilar:
 

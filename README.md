@@ -1,3 +1,7 @@
+<div align="right">
+<img width="32px" src="img/algo2.svg">
+</div>
+
 ## Algoritmos y Progamación II - 1C2023
 
 ### TDA Abb: de Michelle Chen - 105506 - mchen@fi.uba.ar
